@@ -1,0 +1,69 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>CYBERSPACE STUDIO — Music workspace</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme-overrides.css"></head><body><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>CYBER<span class="accent">SPACE</span></span></a><nav class="top-nav"><a href="index.html">О проекте</a><a href="studio.html">Studio</a><a href="ai-generator.html">AI Generator</a><a href="artists.html">Артисты</a><a href="track-analysis.html">Разбор треков</a><a href="production.html">Создание музыки</a></nav><div class="top-status"><span class="status-dot"></span> MUSIC & TECHNOLOGY</div></header><main><section class="page-shell" style="padding-bottom:25px"><div class="eyebrow">DIGITAL AUDIO WORKSPACE / CREATE</div><h1>CYBERSPACE<br><span class="gradient-text">STUDIO.</span></h1><p class="lead">Твоя мини-студия прямо в браузере. Создавай ударные, сочиняй мелодии, записывай голос и регулируй уровни звука. Для начала выбери инструмент ниже.</p><div class="tool-controls"><a class="tool-btn primary" href="#beat">Beat Maker</a><a class="tool-btn" href="#piano">Piano Roll</a><a class="tool-btn" href="#vocal">Vocal Recorder</a><a class="tool-btn" href="#mixer">Mixer & Export</a><a class="tool-btn primary" href="ai-generator.html">✦ AI Music Generator</a></div></section><section class="studio-section section-wrap" id="beat">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / INTERACTIVE STUDIO</div><h2>BEAT <span class="accent">LAB.</span></h2></div>
+        <div class="live-pill"><span class="status-dot"></span> LIVE SEQUENCER</div>
+      </div>
+
+      <div class="studio-panel">
+        <div class="studio-topline">
+          <div class="project-name"><span class="project-icon">◈</span><div><strong>UNTITLED BEAT</strong><small>PROJECT / 001</small></div></div>
+          <div class="transport">
+            <button class="transport-btn play-btn" id="playBtn" aria-label="Воспроизвести"><span class="play-icon">▶</span><span class="btn-label">PLAY</span></button>
+            <button class="transport-btn stop-btn" id="stopBtn" aria-label="Остановить"><span>■</span><span class="btn-label">STOP</span></button>
+          </div>
+          <div class="engine-state"><span class="engine-light" id="engineLight"></span><span id="engineText">STOPPED</span></div>
+        </div>
+
+        <div class="controls-row">
+          <div class="control-block tempo-control">
+            <label for="bpm">TEMPO <strong id="bpmValue">120</strong><small>BPM</small></label>
+            <input id="bpm" type="range" min="60" max="180" value="120">
+            <div class="range-ends"><span>60</span><span>180</span></div>
+          </div>
+          <div class="control-block swing-control">
+            <label for="swing">SWING <strong id="swingValue">0</strong><small>%</small></label>
+            <input id="swing" type="range" min="0" max="60" value="0">
+            <div class="range-ends"><span>STRAIGHT</span><span>SHUFFLE</span></div>
+          </div>
+          <div class="control-block volume-control">
+            <label for="volume">MASTER <strong id="volumeValue">75</strong><small>%</small></label>
+            <input id="volume" type="range" min="0" max="100" value="75">
+            <div class="range-ends"><span>0</span><span>100</span></div>
+          </div>
+          <div class="preset-control">
+            <label for="preset">QUICK PATTERN</label>
+            <select id="preset">
+              <option value="custom">Custom pattern</option>
+              <option value="basic">Basic groove</option>
+              <option value="house">House pulse</option>
+              <option value="trap">Trap rhythm</option>
+              <option value="empty">Empty pattern</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sequencer-head">
+          <div><span class="section-kicker">STEP SEQUENCER</span><p>Нажимай на ячейки, чтобы включать и выключать удары.</p></div>
+          <div class="step-legend"><span><i class="legend-active"></i> ACTIVE</span><span><i class="legend-current"></i> PLAYHEAD</span></div>
+        </div>
+
+        <div class="sequencer-scroll">
+          <div class="sequencer" id="sequencer">
+            <div class="step-numbers"><div class="track-spacer">TRACK</div><div class="steps-labels" id="stepLabels"></div></div>
+            <div class="track-row" data-track="kick"><div class="track-info"><span class="track-color kick-color"></span><div><strong>KICK</strong><small>LOW / 808</small></div><button class="mute-btn" data-mute="kick" aria-label="Выключить Kick">M</button></div><div class="steps" id="steps-kick"></div></div>
+            <div class="track-row" data-track="snare"><div class="track-info"><span class="track-color snare-color"></span><div><strong>SNARE</strong><small>CLAP / HIT</small></div><button class="mute-btn" data-mute="snare" aria-label="Выключить Snare">M</button></div><div class="steps" id="steps-snare"></div></div>
+            <div class="track-row" data-track="hat"><div class="track-info"><span class="track-color hat-color"></span><div><strong>HI-HAT</strong><small>HIGH / NOISE</small></div><button class="mute-btn" data-mute="hat" aria-label="Выключить Hi-hat">M</button></div><div class="steps" id="steps-hat"></div></div>
+            <div class="track-row" data-track="clap"><div class="track-info"><span class="track-color clap-color"></span><div><strong>CLAP</strong><small>SNAP / FX</small></div><button class="mute-btn" data-mute="clap" aria-label="Выключить Clap">M</button></div><div class="steps" id="steps-clap"></div></div>
+          </div>
+        </div>
+
+        <div class="studio-footer">
+          <div class="pattern-info"><span class="tiny-pulse"></span><span id="patternInfo">16 STEPS · 4 TRACKS · 1 BAR</span></div>
+          <div class="studio-actions">
+            <button class="text-btn" id="randomBtn">⤨ RANDOMIZE</button>
+            <button class="text-btn" id="clearBtn">⌫ CLEAR</button>
+          </div>
+        </div>
+        <div class="studio-hint" id="studioHint" role="status">Нажми PLAY, чтобы услышать свой ритм. При первом запуске браузер может попросить разрешение на звук.</div>
+      </div>
+    </section><section class="studio-tools"><div class="glass-card tool-panel" id="piano"><div class="tool-head"><div><div class="tool-kicker">02 / MELODY CREATOR</div><h2>Piano Roll</h2><p>Нажимай на клетки, чтобы добавлять ноты. По горизонтали — время, по вертикали — высота звука.</p></div><span class="live-pill">16 STEPS · 8 NOTES</span></div><div class="piano-grid" id="pianoGrid"></div><div class="tool-controls"><label class="field">Темп <input id="pianoBpm" type="range" min="60" max="180" value="120"><output id="pianoBpmOut">120 BPM</output></label><button class="primary" id="playPiano">▶ Слушать мелодию</button><button id="clearPiano">Очистить ноты</button></div><p class="info-note">Мелодия генерируется синтезатором браузера. Это MIDI-подобная сетка для создания простых музыкальных фраз.</p></div><div class="glass-card tool-panel" id="vocal"><div class="tool-head"><div><div class="tool-kicker">03 / VOICE CAPTURE</div><h2>Vocal Recorder</h2><p>Запиши голос или короткую вокальную партию через микрофон, затем прослушай результат.</p></div><span class="record-status" id="recordStatus">ГОТОВ К ЗАПИСИ</span></div><div class="recorder-row"><button class="tool-btn primary" id="recordStart">● Начать запись</button><button class="tool-btn" id="recordStop" disabled>■ Остановить</button><button class="tool-btn" id="recordClear">Удалить запись</button><button class="tool-btn" id="recordDownload">↓ Скачать запись</button></div><audio class="recording-audio" id="recordPlayback" controls></audio><p class="info-note">Браузер запросит разрешение на микрофон. Запись обычно работает на localhost или защищённом HTTPS-соединении. На обычном открытии HTML-файла доступ к микрофону может быть ограничен.</p></div><div class="glass-card tool-panel" id="mixer"><div class="tool-head"><div><div class="tool-kicker">04 / LEVEL CONTROL</div><h2>Mixer</h2><p>Управляй уровнями основных дорожек. Master управляет общей громкостью битмейкера.</p></div></div><div class="mixer-grid"><div class="mixer-strip"><strong>KICK</strong><input type="range" min="0" max="100" value="85" data-mix="kick"><output>85%</output></div><div class="mixer-strip"><strong>SNARE</strong><input type="range" min="0" max="100" value="75" data-mix="snare"><output>75%</output></div><div class="mixer-strip"><strong>HI-HAT</strong><input type="range" min="0" max="100" value="65" data-mix="hat"><output>65%</output></div><div class="mixer-strip"><strong>CLAP</strong><input type="range" min="0" max="100" value="65" data-mix="clap"><output>65%</output></div><div class="mixer-strip"><strong>MELODY</strong><input type="range" min="0" max="100" value="70" id="mixerMelody"><output>70%</output></div><div class="mixer-strip"><strong>MASTER</strong><input type="range" min="0" max="100" value="75" id="mixerMaster"><output>75%</output></div></div><p class="info-note">В этой учебной версии индивидуальные фейдеры показывают и сохраняют баланс дорожек интерфейса; общий Master связан с громкостью секвенсора. Полноценная маршрутизация отдельных аудиоканалов — возможное дальнейшее расширение проекта.</p></div><div class="glass-card tool-panel" id="export"><div class="tool-head"><div><div class="tool-kicker">05 / BOUNCE YOUR IDEA</div><h2>Export Beat</h2><p>Собери ритм в секвенсоре выше и экспортируй один цикл в WAV.</p></div></div><div class="tool-controls"><label class="field">Длина <select id="exportBars"><option value="1">1 такт</option><option value="2">2 такта</option><option value="4">4 такта</option></select></label><button class="tool-btn primary" id="exportWav">↓ Экспортировать WAV</button><span class="record-status" id="exportStatus">ГОТОВ К ЭКСПОРТУ</span></div><p class="info-note">Экспорт формирует WAV-файл из текущего рисунка ударных и нот Piano Roll. Записанный голос сохраняется отдельным аудиофайлом через кнопку «Скачать запись».</p></div></section></main><footer class="footer"><a class="brand" href="index.html">CYBER<span class="accent">SPACE</span></a><span>CYBERSPACE STUDIO · CREATE YOUR SOUND</span><span>© 2026</span></footer><script src="script.js"></script><script src="studio.js"></script></body></html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>CYBERSPACE — Track Analysis</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="track-analysis.css">
+<link rel="stylesheet" href="theme-overrides.css"></head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="CYBERSPACE — на главную">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>CYBER<span class="accent">SPACE</span></span>
+    </a>
+    <nav class="top-nav"><a href="index.html">О проекте</a><a href="studio.html">Studio</a><a href="ai-generator.html">AI Generator</a><a href="artists.html">Артисты</a><a href="track-analysis.html">Разбор треков</a><a href="production.html">Создание музыки</a></nav>
+    <div class="top-status"><span class="status-dot"></span> AUDIO RESEARCH <a href="index.html#contact">CONTACT ↗</a></div>
+  </header>
+
+  <main>
+    <section class="analysis-hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> SOUND • STRUCTURE • PRODUCTION</div>
+      <h1>РАЗБЕРЁМ<br><span class="gradient-text">ЭТОТ ТРЕК.</span></h1>
+      <p>Из чего складывается современная песня? Исследуем ритм, бас, инструменты, вокал и сведение на примерах известных композиций.</p>
+      <div class="hero-meta"><span>06 TRACKS IN DATABASE</span><span class="meta-line"></span><span>LISTEN • ANALYZE • LEARN</span></div>
+    </section>
+
+    <section class="section-wrap track-library">
+      <div class="section-heading">
+        <div><div class="section-kicker">01 / TRACK DATABASE</div><h2>ВЫБЕРИ <span class="accent">ТРЕК.</span></h2></div>
+        <span class="library-count">01 — 02 / 2026</span>
+      </div>
+
+      <div class="track-grid">
+        <button class="track-card selected" data-track="queen" type="button">
+          <span class="track-card-index">TRACK / 001</span>
+          <span class="track-art"><img src="assets/covers/cover-tsaritsa.jpg" alt="Обложка трека Царица" loading="lazy"></span>
+          <span class="track-card-info"><strong>Царица</strong><small>ANNA ASTI · 2023</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+        <button class="track-card" data-track="bars" type="button">
+          <span class="track-card-index">TRACK / 002</span>
+          <span class="track-art"><img src="assets/covers/cover-po-baram.jpg" alt="Обложка трека По барам" loading="lazy"></span>
+          <span class="track-card-info"><strong>По барам</strong><small>ANNA ASTI · 2022</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+        <button class="track-card" data-track="kitchen" type="button">
+          <span class="track-card-index">TRACK / 003</span>
+          <span class="track-art"><img src="assets/covers/cover-nochyu-na-kuhne.jpg" alt="Обложка трека Ночью на кухне" loading="lazy"></span>
+          <span class="track-card-info"><strong>Ночью на кухне</strong><small>ANNA ASTI · 2022</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+        <button class="track-card" data-track="storm" type="button">
+          <span class="track-card-index">TRACK / 004</span>
+          <span class="track-art"><img src="assets/covers/cover-groza.jpg" alt="Обложка трека Гроза" loading="lazy"></span>
+          <span class="track-card-info"><strong>Гроза</strong><small>ANNA ASTI · 2025</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+        <button class="track-card" data-track="chocolate" type="button">
+          <span class="track-card-index">TRACK / 005</span>
+          <span class="track-art"><img src="assets/covers/cover-shokolad.jpg" alt="Обложка трека Шоколад" loading="lazy"></span>
+          <span class="track-card-info"><strong>Шоколад</strong><small>ANNA ASTI · 2025</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+        <button class="track-card" data-track="vysshie" type="button">
+          <span class="track-card-index">TRACK / 006</span>
+          <span class="track-art"><img src="assets/covers/cover-vysshie-sily.jpg" alt="Обложка трека Высшие силы" loading="lazy"></span>
+          <span class="track-card-info"><strong>Высшие силы</strong><small>ANNA ASTI · 2025</small></span>
+          <span class="track-open">ОТКРЫТЬ РАЗБОР ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section-wrap analysis-section" id="analysis">
+      <div class="analysis-title-row">
+        <div><div class="section-kicker">02 / DEEP DIVE</div><h2 id="songTitle">ЦАРИЦА</h2><p id="songSubtitle" class="song-subtitle">ANNA ASTI · Сингл, 2023 · 3:35</p></div>
+        <div class="analysis-tag"><span class="status-dot"></span> TRACK STUDY</div>
+      </div>
+
+      <div class="credits-panel">
+        <div class="credits-heading"><span>КРЕДИТЫ ТРЕКА</span><span class="credits-line"></span><span id="releaseYear">2023</span></div>
+        <div class="credits-grid">
+          <div><small>ИСПОЛНИТЕЛЬ</small><strong id="artistCredit">ANNA ASTI</strong></div>
+          <div><small>АВТОР СЛОВ И МУЗЫКИ</small><strong id="writerCredit">Дмитрий Лорен</strong></div>
+          <div><small>МУЗЫКАЛЬНЫЙ ПРОДАКШЕН</small><strong id="producerCredit">Олег Сашко</strong></div>
+          <div><small>ВОКАЛЬНЫЙ ПРОДЮСЕР</small><strong id="vocalCredit">Екатерина Трубилина</strong></div>
+          <div><small>СВЕДЕНИЕ И МАСТЕРИНГ</small><strong id="mixCredit">Сергей Купцов</strong></div>
+          <div><small>ЖАНРОВОЕ НАПРАВЛЕНИЕ</small><strong id="genreCredit">Поп-музыка</strong></div>
+        </div>
+        <p class="credits-note">Состав команды указан по опубликованным кредитам релиза и официальному описанию клипа. В разных источниках перечень участников может отличаться.</p>
+      </div>
+
+      <section class="song-player-panel" aria-label="Локальное прослушивание песни">
+        <div class="song-player-copy">
+          <span class="section-kicker">LOCAL AUDIO / OFFLINE READY</span>
+          <h3>ПОСЛУШАЙ ТРЕК</h3>
+          <p>Плеер работает с аудиофайлом на твоём устройстве. Для показа без интернета положи MP3 в папку <code>audio</code> рядом с сайтом или выбери файл вручную.</p>
+        </div>
+        <div class="local-player" id="localPlayerBox">
+          <div class="player-art"><span class="player-disc"><i></i></span><span class="player-art-label">CYBERSPACE<br><b id="playerTrackName">ЦАРИЦА</b></span></div>
+          <div class="player-main">
+            <div class="player-now"><span class="player-live-dot"></span><span id="playerStatus">АУДИОФАЙЛ НЕ ДОБАВЛЕН</span></div>
+            <audio id="songAudio" controls preload="none"></audio>
+            <div class="player-actions"><label class="file-pick" for="songFile">＋ ВЫБРАТЬ АУДИОФАЙЛ</label><input id="songFile" type="file" accept="audio/*"><span class="player-hint">MP3 · WAV · OGG · M4A</span></div>
+          </div>
+        </div>
+        <p class="player-note">Аудиофайлы не включены в архив. Используй собственные файлы или записи, на воспроизведение которых у тебя есть разрешение. После добавления в папку audio сайт сможет запускать их локально.</p>
+      </section>
+
+      <div class="sound-map">
+        <div class="sound-map-head"><div><span class="section-kicker">03 / SOUND LAYERS</span><h3>ИЗ ЧЕГО СОБРАНО ЗВУЧАНИЕ?</h3></div><span class="sound-map-caption">ВЫБЕРИ СЛОЙ</span></div>
+        <div class="layer-tabs" role="tablist" aria-label="Элементы музыкального трека">
+          <button class="layer-tab active" data-layer="beat" type="button">01 / БИТ</button>
+          <button class="layer-tab" data-layer="bass" type="button">02 / БАС</button>
+          <button class="layer-tab" data-layer="instruments" type="button">03 / ИНСТРУМЕНТЫ</button>
+          <button class="layer-tab" data-layer="vocal" type="button">04 / ВОКАЛ</button>
+          <button class="layer-tab" data-layer="mix" type="button">05 / СВЕДЕНИЕ</button>
+        </div>
+        <article class="layer-content" aria-live="polite">
+          <div class="layer-visual" id="layerVisual"><div class="pulse-ring"></div><div class="pulse-core">01</div><div class="visual-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="layer-copy"><div class="layer-label" id="layerLabel">RHYTHM SECTION</div><h3 id="layerTitle">БИТ И УДАРНЫЕ</h3><p id="layerDescription"></p><div class="layer-detail" id="layerDetail"></div><div class="layer-audio-controls"><button id="demoPlay" class="demo-play" type="button">▶ СЛУШАТЬ ПРИМЕР СЛОЯ</button><span id="demoStatus" class="demo-status" aria-live="polite">Звуковая иллюстрация, не оригинальная дорожка</span></div></div>
+        </article>
+      </div>
+
+      <div class="structure-panel">
+        <div class="structure-head"><div><span class="section-kicker">04 / ARRANGEMENT</span><h3>КАК РАЗВИВАЕТСЯ КОМПОЗИЦИЯ</h3></div><span class="sound-map-caption">УПРОЩЁННАЯ СХЕМА</span></div>
+        <div class="structure-flow" id="structureFlow">
+          <div class="structure-block"><span>01</span><strong>ИНТРО</strong><small>Знакомство со звучанием</small></div>
+          <div class="structure-block"><span>02</span><strong>КУПЛЕТ</strong><small>Развитие истории</small></div>
+          <div class="structure-block highlight"><span>03</span><strong>ПРИПЕВ</strong><small>Главный музыкальный акцент</small></div>
+          <div class="structure-block"><span>04</span><strong>ПОВТОР / ФИНАЛ</strong><small>Закрепление хука</small></div>
+        </div>
+        <p class="structure-note">Это учебная схема формы, а не точная расстановка музыкальных тактов. Для детального анализа по секундам понадобятся аудиофайл и прослушивание отдельных фрагментов.</p>
+      </div>
+
+      <section class="quick-quiz" id="quickQuiz">
+        <div class="section-kicker">05 / QUICK CHECK</div>
+        <div class="quiz-head"><div><h3>ПРОВЕРЬ СЛУХ</h3><p>Небольшой вопрос по музыкальному продакшену.</p></div><span class="quiz-count">1 ВОПРОС</span></div>
+        <p class="quiz-question">Какую задачу в треке в первую очередь выполняет бас?</p>
+        <div class="quiz-options">
+          <button type="button" data-answer="wrong">Только создаёт мелодию вокала</button>
+          <button type="button" data-answer="right">Поддерживает низ и связывает ритм с гармонией</button>
+          <button type="button" data-answer="wrong">Заменяет мастеринг</button>
+        </div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Выбери вариант — сайт проверит ответ.</p>
+      </section>
+
+      <div class="takeaway-panel">
+        <span class="takeaway-icon">✳</span>
+        <div><span class="section-kicker">05 / WHAT TO NOTICE</span><h3>НА ЧТО ОБРАТИТЬ ВНИМАНИЕ?</h3><p id="takeawayText"></p></div>
+      </div>
+
+      <div class="source-row">
+        <span>ИСТОЧНИКИ КРЕДИТОВ</span>
+        <div id="sourceLinks"></div>
+      </div>
+      <p class="method-note">Важно: описание звуковых слоёв — учебный разбор на слух полной фонограммы, а не анализ исходных студийных дорожек (stems). Точные BPM, тональность и используемые плагины здесь намеренно не указываются без надёжного подтверждения.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>CYBER<span class="accent">SPACE</span></span></a><span>EXPERIMENT WITH SOUND. POWERED BY CODE.</span><span>© 2026 CYBERSPACE</span></footer>
+  <script src="track-analysis.js"></script>
+</body>
+</html>
